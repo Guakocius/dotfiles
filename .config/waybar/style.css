@@ -1,0 +1,486 @@
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+}
+
+window#waybar {
+    background-color: transparent;
+    /*border-bottom: 3px solid rgba(100, 114, 125, 0.5);*/
+    color: #000000;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+window#waybar.empty {
+    background-color: #000000;
+}
+
+button {
+    border: none;
+    border-radius: 10px 10px;
+    padding: 0 5px;
+    background-color: #a4c8ff;
+    min-width: 60px;
+    min-height: 3.54ex;
+    transition: box-shadow .2s ease;
+    box-shadow: inset 0px 0px 10px 2px #a6f0ff;
+
+    animation-name: rounding;
+    animation-duration: 1.5s;
+    animation-timing-function: steps(30);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+button:hover {
+    background: inherit;
+    box-shadow: inset 0 -7px #000000;
+}
+
+#pulseaudio:hover {
+    /*background-color: #a37800;*/
+}
+
+#workspaces button {
+    padding: 10px 20px;
+    background-color: #636363;
+    color: #e6d9ff;
+    margin-left: 5px;
+    border-radius: 10px;
+}
+
+#workspaces button:hover {
+    /*background: rgba(0, 0, 0, 0.2);*/
+    background-color: #363636;
+    box-shadow: inset 0 -7px #000000;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    /*background-color: #64727D;*/
+    background-color: transparent;
+    box-shadow: inset 0 -3px #ffffff;
+}
+
+#workspaces button.urgent {
+    background-color: #eb4d4b;
+}
+
+#mode {
+    background-color: #64727D;
+    box-shadow: inset 0 -3px #ffffff;
+}
+
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#custom-media,
+#custom-date,
+#custom-calendar,
+#custom-power,
+#tray,
+#mode,
+#idle_inhibitor,
+#scratchpad {
+    padding: 0 5px;
+    background-color: #636363;
+    min-width: 60px;
+    min-height: 6.54ex;
+    transition: box-shadow .2s ease;
+    color: #e6d9ff;
+}
+
+@keyframes fill {
+    to {
+        box-shadow: inset 7rem 0 0 0 #ff8ad8;
+    }
+}
+
+@keyframes rounding {
+    to {
+        background-color: #ff6ec7;
+        box-shadow: inset 0px 0px 10px 6px #ff8ad8;
+    }
+}
+
+@keyframes sauron {
+    to {
+        background-color: #281212;
+        box-shadow: inset 0px 0px 10px 6px #141414;
+    }
+}
+
+#network,
+#pulseaudio #wireplumber,
+#pulseaudio,
+#custom-date,
+#custom-calendar,
+#custom-bluetooth,
+#custom-power,
+#custom-media,
+#temperature {
+    padding: 0 5px;
+    background-color: #a4c8ff;
+    min-width: 60px;
+    min-height: 6.54ex;
+    transition: box-shadow .2s ease;
+    box-shadow: inset 0px 0px 10px 2px #a6f0ff;
+    border-radius: 10px 10px;
+
+    animation-name: rounding;
+    animation-duration: 1.5s;
+    animation-timing-function: steps(30);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+
+#window,
+#workspaces {
+    /*margin: 0 4px;*/
+}
+
+.modules-left>widget:first-child>#workspaces {
+    margin-left: 0;
+}
+
+.modules-right>widget:last-child>#workspaces {
+    margin-right: 0;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}
+
+label:focus {
+    background-color: #000000;
+}
+
+#cpu {
+    background-color: #e69138;
+    color: #880808;
+    min-width: 64px;
+    border-top-left-radius: 0 100px;
+    border-bottom-left-radius: 0 100px;
+}
+
+#custom-aftercpu {
+    /* background-color: red; */
+    color: rgba(255, 0, 0, 0);
+    margin-right: -33px;
+    min-width: 50px;
+    border-top-left-radius: 100px;
+    border-bottom-left-radius: 100px;
+    box-shadow: 0px 0px 0px 9px #ffe599;
+    /* border-left: none; */
+}
+
+#memory {
+    background-color: #e69138;
+    color: #880808;
+    min-width: 64px;
+    border-top-right-radius: 0px 100px;
+    border-bottom-right-radius: 0 100px;
+    box-shadow: 19px 0px 0px 0px #e69138;
+    border-left: none;
+}
+
+#custom-prememory {
+    color: rgba(0, 0, 0, 0);
+    margin-left: -33px;
+    min-width: 50px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    box-shadow: 19px 0px 0px 0px #ffe599;
+    ;
+    border-left: none;
+}
+
+#disk {
+    background-color: #964B00;
+    border-radius: 10px;
+}
+
+#backlight {
+    background-color: #90b1b1;
+    border-radius: 10px;
+}
+
+#network {
+    /*Übackground-color: #2980b9;*/
+}
+
+#network.disconnected {
+    /*    background-color: #f53c3c;*/
+}
+
+#network:hover {
+    box-shadow: inset 0 -7px #000000;
+}
+
+
+#pulseaudio {
+    background-color: #f1c40f;
+    color: #000000;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+#pulseaudio.muted {
+    background-color: #90b1b1;
+    color: #2a5c45;
+}
+
+#pulseaudio:hover {
+    box-shadow: inset 0 -7px #000000;
+}
+
+#wireplumber {
+    background-color: #fff0f5;
+    color: #000000;
+}
+
+#wireplumber.muted {
+    background-color: #f53c3c;
+}
+
+#custom-media {
+    background-color: #66cc99;
+    color: #2a5c45;
+    min-width: 100px;
+}
+
+#custom-media.custom-spotify {
+    background-color: #66cc99;
+}
+
+#custom-bluetooth {
+    background-color: #0082fc;
+}
+
+#custom-bluetooth:hover {
+    box-shadow: inset 0 -7px #000000;
+}
+
+#custom-date {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: #74b9ff;
+}
+
+#custom-calendar {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: #a29bfe;
+}
+
+#custom-date:hover {
+    box-shadow: inset 0 -7px #000000;
+}
+
+#temperature {
+    background-color: #f0932b;
+}
+
+#temperature.critical {
+    background-color: #eb4d4b;
+}
+
+#tray {
+    background-color: #2980b9;
+}
+
+#tray>.passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray>.needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: #eb4d4b;
+}
+
+#idle_inhibitor {
+    background-color: #2d3436;
+}
+
+#idle_inhibitor.activated {
+    background-color: #ecf0f1;
+    color: #2d3436;
+}
+
+#language {
+    background: #00b093;
+    color: #740864;
+    padding: 0 5px;
+    margin: 0 5px;
+    min-width: 16px;
+}
+
+#keyboard-state {
+    background: #97e1ad;
+    color: #000000;
+    padding: 0 0px;
+    margin: 0 5px;
+    min-width: 16px;
+}
+
+#keyboard-state>label {
+    padding: 0 5px;
+}
+
+#keyboard-state>label.locked {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#scratchpad {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#scratchpad.empty {
+    background-color: transparent;
+}
+
+#custom-power {
+    background-color: #a4c8ff;
+    color: #e6d9ff;
+    padding: 0 5px;
+    margin: 0 5px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+#custom-menu {
+    background-color: #281212;
+    color: #000000;
+    padding: 0 0;
+    border-radius: 50%;
+    border: none;
+    min-width: 6.54ex;
+    min-height: 6.54ex;
+    transition: all 0.5s ease;
+
+    animation-name: sauron;
+    animation-duration: 1.5s;
+    animation-timing-function: steps(30);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+/*#group-menu-group #custom-menu:hover {
+    background-color: @color-buttons-hover-right;
+    min-height: 3.80ex;
+    min-width: 3.80ex;
+}*/
+#group-menu-group #custom-menu:hover {
+    background-color: #281212;
+    min-height: 3.80ex;
+    min-width: 3.80ex;
+}
+
+
+#custom-firefox {
+    background-color: rgba(0, 200, 255, 0);
+    color: #ff5300;
+    border-radius: 50%;
+    margin: 10px;
+    transition: all 0.5s ease;
+    /* transition: opacity 0.5s ease, background-color 0.5s ease; */
+}
+
+#custom-firefox:hover {
+    background-color: rgb(150, 50, 0);
+    color: #ff5300;
+    border-radius: 50%;
+    min-width: 3.80ex;
+    min-height: 3.80ex;
+    padding-left: 6px;
+}
+
+#custom-discord {
+    background-color: rgba(0, 200, 255, 0);
+    color: #a6f0ff;
+    border-radius: 50%;
+    margin: 10px;
+    transition: all 0.5s ease;
+}
+
+#custom-discord:hover {
+    background-color: #636363;
+    color: #a6f0ff;
+    border-radius: 50%;
+    min-width: 3.80ex;
+    min-height: 3.80ex;
+    padding-left: 6px;
+}
+
+#custom-spotify {
+    background-color: rgba(0, 200, 255, 0);
+    color: #26A65b;
+    border-radius: 50%;
+    margin: 10px;
+    transition: all 0.5s ease;
+}
+
+#custom-spotify:hover {
+    background-color: #000000;
+    color: #26A65b;
+    border-radius: 50%;
+    min-width: 3.80ex;
+    min-height: 3.80ex;
+    padding-left: 6px;
+    opacity: 1;
+}
+
+#group-menu-group:hover #custom-firefox,
+#group-menu-group:hover>#custom-firefox,
+#group-menu-group.expanded #custom-firefox,
+#group-menu-group:hover #custom-discord,
+#group-menu-group:hover>#custom-discord,
+#group-menu-group.expanded #custom-discord,
+#group-menu-group:hover #custom-spotify,
+#group-menu-group:hover>#custom-spotify,
+#group-menu-group.expanded #custom-spotify {
+    opacity: 1;
+    min-height: 4.44ex;
+    /* margin-left: 10ex; */
+}
+
+#scratchpad {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#scratchpad.empty {
+    background-color: transparent;
+}
+
+#privacy {
+    padding: 0;
+}
+
+#privacy-item {
+    padding: 0 5px;
+    color: #e6d9ff;
+}
+
+#privacy-item.screenshare {
+    background-color: #cf5700;
+}
+
+#privacy-item.audio-in {
+    background-color: #1ca000;
+}
+
+#privacy-item.audio-out {
+    background-color: #0069d4;
+}
