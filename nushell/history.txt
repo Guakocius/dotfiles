@@ -1,0 +1,423 @@
+ls | sort-by file | first 20
+ls 
+ls | sort-by size | first 20
+ls | sort-by size | first 20 | reverse
+ls | sort-by size desc | first 20
+pacman
+pacman -h
+sudo pacman -Syu
+cargo -v
+nvim
+starship init nu | save -f ($nu.default-config-dir | path join 'starship.nu')
+config env
+$nu.config-path
+cd .config/nushell/
+ls
+config env
+$ebv.EDITOR = "nvim"
+$env.EDITOR = "nvim"
+config env
+config conf
+config config
+config
+l
+ls
+nvim config.nu
+config nu
+ls
+cat history.txt
+echo a && echo b
+echo a and echo b
+echo a; echo b
+a b c d e f g
+echo (a b c d e f g)
+echo a
+echo a b c d e f g
+help ls
+ls -f ..
+cd 
+ls -f ..
+help commands | explore
+man explore
+help explore
+:h
+explore :h
+: h
+explore: h
+explore : h
+ls | where type == file
+ls
+$in
+echo $in
+$in
+clear
+hello o> hello.tyt
+hello o> hello.txt
+"hello" o> hello.txt
+cat hello.txt
+cat hello.tyt
+rm hello.txt hello.tyt
+ls
+ls | where name like hello.t*
+help like
+man like
+man pacman
+reboot
+ls
+config nu
+$env.EDITOR = "nvim"
+config nu
+$env.config.buffer_editor = "nvim"
+config nu
+exit
+ls
+ls | get where "#" == 0
+$env.XDG_CONFIG_HOME
+print $env.XDG_CONFIG_HOME
+echo $env.XDG_CONFIG_HOME
+n
+cat .bashrc
+fh
+config nu
+$env.config.buffer_editor = "nvim"
+config nu
+fh
+fh 5
+fh 3
+mkcd sem7
+ls
+cd ..
+rm -r sem7
+cd ..
+mkcd sem7
+ls
+config nu
+config nu --doc  | nu-highlight | less -R
+$PATH
+$env.PATH
+config nu
+$env.PATH
+config nu
+exit
+$env.PATH
+exit
+$env.PATH
+config nu
+$env.PATH
+"12" | into int
+"12"
+date now 
+date now | date to-timezone "Europe/Berlin"
+date now | date to-timezone "Europe/London"
+date
+date now
+date help
+help date
+[one two three] | to yaml
+man date
+man man
+help man
+help mktemp
+help nl
+nl
+man nl
+ls /etc/shells
+cat /etc/shells
+$NU_PLUGIN_DIRS
+help stor
+stor open
+$env.config.table.mode
+table --list
+$env.config.table.mode = "with_love"
+ls
+$env.config.color_config.separator
+$env.config.color_config.separator = "red"
+ls
+table --list
+config nu
+ls
+config nu
+exit
+config nu
+ls
+$env.config.color_config | sort
+$env.config.color_config
+$env.config.color_config.filesize
+$env.config.color_config.filesize = {|x| if $x == 0b { "dark_gray" } else if $x < 1mb { "cyan" } else { "blue" } }
+$env.config.color_config.bool = {|x| if $x { "green" } else { "light_red" } }
+{a:true,b:false,c:0mb,d:0.5mb,e:10mib}
+ls
+config nu
+{a:true,b:false,c:0mb,d:0.5mb,e:10mib}
+exit
+{a:true,b:false,c:0mb,d:0.5mb,e:10mib}
+n
+nvim
+fastfetch
+nvim .config/kitty/kitty.conf
+config nu
+{a:true,b:false,c:0mb,d:0.5mb,e:10mib}
+{a:true,b:false,c:0mb,d:0.5mb,e:10mib,f:"hello"}
+fastfetch
+fastfetch | insepct
+fastfetch | inspect
+fastfetch | debug
+fastfetch
+fastfetch | debug
+fastfetch | ansi strip
+fastfetch | ansi strip | lines | parse "{key}: {value}"
+fastfetch
+config nu
+n
+config nu
+$env.config.buffer_editor = "nvim"
+config nu
+n
+$env.config.buffer_editor = "nvim"
+config nu
+$env.config.filesize.unit = metric
+config nu
+n
+config nu
+ls
+config nu
+nvim .config/kitty/kitty.conf
+exit
+ls
+rm Exercise02-Engelhardt-Alexander.odt
+ls
+cat hyprland.lua
+ls
+rm hyprland.lua
+ls
+cd bevy_june_26_jam/
+ls
+git status
+git reset --hard HEAD
+git pull
+cargo run
+rm -r .cargo/
+cargo run
+cargo update
+git status
+ls
+cd 
+$nu.config-path
+open $nu.config-path
+open $nu.config-path | lines
+open $nu.config-path | lines {|l| l >= 48 && l < 66 }
+open $nu.config-path | lines | slice 48..65
+open $nu.config-path | lines | slice 48..=65
+open $nu.config-path | lines | slice 48..65
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10s,g:0.5,h:"hello"}
+fastfetch
+config nu
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10s,g:0.5,h:"hello"}
+config nu
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10s,g:0.5,h:"hello"}
+fastfetcj
+fastfetch
+config nu
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10s,g:0.5,h:"hello"}
+config nu
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10s,g:0.5,h:"hello"}
+config nu
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10s,g:0.5,h:"hello"}
+config nu
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10s,g:0.5,h:"hello"}
+config nu
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10s,g:0.5,h:"hello"}
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10sec,g:0.5,h:"hello"}
+config nu
+{a:10mib,b:true,c:false,d:10,e:1..10,f:10sec,g:0.5,h:"hello"}
+cd .config/nvim/
+n
+nvim
+ls
+git status
+n#
+n
+git add -A
+git commit -m "Sorted filetypes alphabetically and added nu filetype matching"
+cat .keepassxc-passwd
+git push
+keepassxc 
+open .keepass
+la
+ls -a
+cd 
+ls -a
+open .keepassxc-passwd
+exit
+fh 5
+cd webapp/
+ls
+npm run dev
+cd .config/nvim/
+n
+n
+git status
+git commit -a -m "Fixed import path in lazy.lua"
+cat .keepassxc-passwd
+git push
+keepassxc 
+n
+keepassxc 
+npm run dev
+n
+npm run dev
+714 / 7
+20 * 5
+"hello" * 5
+"" | fill --character "hello" --width (5 * ("hello" | str length))
+0..<5 | each { "hello" } | str join
+exit
+steam
+pkill steam
+steam
+ps | grep steam
+ps
+ps | where name like "steam"
+ps | where name == "steam"
+steam
+sudo pacman -Syu; yay -Syu
+steam
+ps aux
+help ps
+ps | where name =~ "steam"
+$nu.pid
+steam
+killall steam
+ps steam
+stea
+steam
+reboot
+pkill steam
+steam
+ifconfig
+plugin list
+config nu
+plugin add nu_plugin_polars
+plugin list
+plugin use polars
+ls | polars into-df | describe
+plugin add nu_plugin_formats
+plugin add nu_plugin_gstat
+plugin add nu_plugin_query
+plugin add nu_plugin_inc
+ls | query | describe
+plugin list
+exit
+plugin list
+fh 5
+cd webapp/
+fh 5
+cd webapp/
+npx tsx server.ts
+npx tsx src/backend/server.ts
+ls
+ls src
+ls src/backend/
+ls src/backend/server/
+sudo systemctl start mongod
+sudo systemctl enable mongod
+fh 5
+cd webapp/
+sudo systemctl start mongod
+sudo systemctl start mongodb
+systemctl list-unit-files | grep -i mongo
+sudo pacman -Ss mongodb
+sudo pacman -S mongodb-org
+yay -Ss mongodb
+yay -S mongodb
+sudo pacman -S mongodb
+yay -S mongodb
+yay -S python-pymongo mongodb
+yay -S python-timeout-decorator python-pymongo mongodb
+yay -S python-timeout-decorator python-pymongo
+yay -S mongodb
+yay -Scc
+sudo rm -r /var/cache/pacman/pkg/*
+yay -Scc
+sudo systemctl enable mongodb
+sudo systemctl start mongodb
+lsblk -f
+dust
+du -hs .local/
+dust .local/
+dust
+lsblk -f
+pkill spotify
+yay -S mongodb
+lsblk -f
+yay -Scc
+sudo rm -r /var/cache/pacman/pkg/*
+yay -Scc
+lsblk -f
+ls
+lsblk -f
+exit
+sudo pacman -Syu; yay -Syu
+pacman -Qdtq
+sudo pacman -Rns (pacman -Qdtq | lines)
+exit
+cd programming/rust/games/3d/horror/home_invasion/
+rustup update
+cd ../rosewood_nursing_home/
+cargo clean
+cd ../../../2d/horror/slots_from_hell/
+cargo clean
+cd
+cd bevy_june_26_jam/
+cargo clean
+cd ~/programming/rust/games/3d/horror/home_invasion/
+ls
+l
+la
+last
+ls
+git pull
+git status
+n
+ls
+cat generate-doc-cov.sh
+cargo llvm-cov --html
+firefox /home/ciphercorsair/programming/rust/games/3d/horror/home_invasion/target/llvm-cov/html
+n
+cargo test
+lsblk -f
+n
+dust target
+dust target | parse "{size}: {dir}: {bar}: {percent}"
+dust target | parse
+help parse
+dust target
+dust target | parse "{size} {dir} {bar} {percent}"
+ls
+cargo llvm-cov --html
+n
+cargo rust
+cargo test
+n
+cargo test
+cargo llvm-cov --html
+git status
+git add -A
+git commit -m "Added 100% test coverage for rooms.rs"
+cat .keepassxc-passwd
+git push
+keepassxc 
+ls
+shutdown now
+sudo pacman -Syu; yay -Syu; rustup update
+exit
+ls
+ls | get where name == dotfiles
+ls | get where "name" == dotfiles
+ls | get where
+help where
+ls
+ls | where name =~ dotfiles
+ls -a dotfiles/
+cp -r .config/kitty/ dotfiles/
+ls dotfiles/
